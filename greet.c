@@ -3,5 +3,5 @@
 
 void greet(const char *name)
 {
-    printf("Hey, %s!\n", name)
+    printf("Hey, %s!\n", name);
 }
